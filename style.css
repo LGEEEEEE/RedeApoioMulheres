@@ -1,0 +1,254 @@
+/* Paleta de Cores */
+:root {
+    --primary-color: #6a058d; /* Roxo Escuro */
+    --secondary-color: #9b59b6; /* Lilás */
+    --accent-color: #d175b9; /* Rosa Queimado */
+    --background-color: #f7f1fa; /* Lilás Claro */
+    --text-color: #333;
+    --light-text-color: #f0f0f0;
+    --white-color: #ffffff;
+}
+
+/* Estilos Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Cabeçalho e Navegação */
+header {
+    background-color: var(--white-color);
+    padding: 15px 0;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header .logo img {
+    max-width: 300px; /* Ajuste o tamanho conforme necessário */
+    margin: 0 auto;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 10px;
+}
+
+nav ul li a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--accent-color);
+}
+
+/* Seção Hero (Banner Principal) */
+.hero {
+    background: linear-gradient(rgba(106, 5, 141, 0.8), rgba(155, 89, 182, 0.8)), url('https://images.unsplash.com/photo-1656473031960-7401a4ae3f0e?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') no-repeat center center/cover;
+    color: var(--light-text-color);
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 2.8em;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#cta-button {
+    background-color: var(--accent-color);
+    color: var(--light-text-color);
+    border: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#cta-button:hover {
+    background-color: #b85e9e;
+}
+
+/* Seções de Conteúdo */
+.content-section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.content-section h2 {
+    font-size: 2.2em;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.content-section .section-subtitle {
+    font-size: 1.1em;
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+    color: #555;
+}
+
+/* Pilares de Atuação */
+.pilares-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.pilar-card {
+    background-color: var(--white-color);
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pilar-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+.pilar-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.pilar-card h3 {
+    font-size: 1.5em;
+    color: var(--secondary-color);
+    margin: 20px 20px 10px 20px;
+}
+
+.pilar-card p {
+    padding: 0 20px 20px 20px;
+}
+
+/* Seção ODS */
+.dark-section {
+    background-color: var(--secondary-color);
+    color: var(--light-text-color);
+}
+
+.dark-section h2 {
+    color: var(--light-text-color);
+}
+
+.ods-logos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.ods-item {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+/* Seção Equipe */
+#equipe .team-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+#equipe .team-list span {
+    background-color: var(--secondary-color);
+    color: var(--light-text-color);
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.9em;
+}
+
+#apresentacao{
+    text-align: center;
+}
+
+.lg{
+    color: var(--white-color);
+    text-decoration: none;
+
+}
+
+.lg:hover{
+    text-decoration: underline;
+}
+
+.presentation-btn {
+    text-decoration: none;
+    background-color: var(--accent-color);
+    color: var(--light-text-color);
+    border: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.presentation-btn:hover {
+    background-color: #b85e9e;
+    padding: 25px;
+    transition: 0.5s;
+}
+
+
+/* Rodapé */
+footer {
+    background-color: var(--primary-color);
+    color: var(--light-text-color);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
